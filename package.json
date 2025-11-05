@@ -1,7 +1,7 @@
 {
   "name": "react-test-app",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.4",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -13,8 +13,6 @@
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
-  "dependencies": {
-    "@yourorg/my-react-lib": "^0.0.3"  },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
     "@types/node": "^24.6.0",
@@ -28,5 +26,8 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.45.0",
     "vite": "^7.1.7"
+  },
+  "dependencies": {
+    "@yourorg/my-react-lib": "0.0.4"
   }
 }
